@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Page Title & Description (Shown in WhatsApp Preview) -->
+  <title>View manifesto</title>
+  <meta name="description" content="Check out my manifesto here">
+
+  <!-- Open Graph / WhatsApp Preview Tags -->
+  <!-- NOTE: WhatsApp requires a FULL URL (https://...) for og:image, relative paths like "./photo.jpg" often fail in WhatsApp -->
+  <meta property="og:title" content="View Document" />
+  <meta property="og:description" content="Click to open the file on Google Drive." />
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/preview.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Fallback Redirect if JavaScript is disabled -->
+  <meta http-equiv="refresh" content="1; url=https://drive.google.com/file/d/1KZw7IE5_ZqUVXoefL9AlEmNtTsgoyakX/view?usp=drivesdk">
+
+  <script>
+    // Replace the URL below with your Google Drive share link
+    const driveUrl = "https://drive.google.com/file/d/1KZw7IE5_ZqUVXoefL9AlEmNtTsgoyakX/view?usp=drivesdk";
+    
+    // Redirects immediately when opened in a real browser
+    window.location.replace(driveUrl);
+  </script>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding-top: 50px;">
+  <p>Redirecting to Google Drive...</p>
+  <p>If you are not redirected automatically, <a href="https://drive.google.com/file/d/1KZw7IE5_ZqUVXoefL9AlEmNtTsgoyakX/view?usp=drivesdk">click here</a>.</p>
+</body>
+</html>
